@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="container nav">
+            <h1 class="logo">My Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="menu-toggle">☰</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h2>Hello, I'm <span>Konda Sai Praveen Reddy</span></h2>
+                <p>A passionate Web Developer creating beautiful and responsive websites.</p>
+                <a class="btn" href="#projects">View My Work</a>
+            </div>
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/404/53da23176332383.Y3JvcCwxNjE2LDEyNjQsMCww.jpg" alt="Web Developer Image" class="hero-img">
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+        <h2 class="section-title">About Me</h2>
+        <p>
+            I am a dedicated web developer specializing in front-end technologies such as 
+            HTML, CSS, JavaScript, and modern frameworks. I focus on creating responsive, 
+            user-friendly interfaces and enjoyable digital experiences.
+        </p>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+            <!-- Project 1 -->
+<div class="project-card">
+    <img src="https://via.placeholder.com/400x250.png?text=Weather+App" alt="Weather App Project">
+    <h3>Weather Forecast App</h3>
+    <p>A responsive web app that shows real-time weather data using OpenWeatherMap API. Built with HTML, CSS, and JavaScript.</p>
+</div>
+
+<!-- Project 2 -->
+<div class="project-card">
+    <img src="https://via.placeholder.com/400x250.png?text=Todo+App" alt="Todo App Project">
+    <h3>Todo List Manager</h3>
+    <p>An interactive task management app allowing users to add, edit, and delete tasks. Built with JavaScript, localStorage, and modern CSS styling.</p>
+</div>
+
+<!-- Project 3 -->
+<div class="project-card">
+    <img src="https://via.placeholder.com/400x250.png?text=Portfolio+Site" alt="Portfolio Website Project">
+    <h3>Personal Portfolio Website</h3>
+    <p>A modern, responsive portfolio website showcasing projects, skills, and contact form. Built using HTML, CSS, and JavaScript with smooth animations and mobile responsiveness.</p>
+</div>
+
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Me</h2>
+
+            <form id="contact-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="form-status"></p>
+            </form>
+
+            <div class="social-links">
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Your Name. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
